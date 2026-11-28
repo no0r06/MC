@@ -1,0 +1,350 @@
+{
+  "canvas": {
+    "width": 1254,
+    "height": 1254,
+    "prototypePreviewYOffset": 120
+  },
+  "layerOrder": [
+    "back",
+    "body",
+    "shoe",
+    "bottom",
+    "top",
+    "front"
+  ],
+  "dressModeLayerOrder": [
+    "back",
+    "body",
+    "shoe",
+    "dress",
+    "front"
+  ],
+  "body": {
+    "baseRect": [
+      0,
+      0,
+      1254,
+      1254
+    ]
+  },
+  "assets": {
+    "front": {
+      "Long strands": {
+        "baseRect": {
+          "x": 425,
+          "y": -18,
+          "width": 400,
+          "height": 510
+        },
+        "adjustment": {
+          "xOffset": -1,
+          "yOffset": 18,
+          "widthPercent": 98,
+          "heightPercent": 114
+        },
+        "renderRect": {
+          "x": 424,
+          "y": 0,
+          "width": 392.0,
+          "height": 581.4
+        },
+        "status": "user-approved"
+      },
+      "Curtain bangs": {
+        "baseRect": {
+          "x": 390,
+          "y": -25,
+          "width": 465,
+          "height": 430
+        },
+        "adjustment": {
+          "xOffset": -4,
+          "yOffset": -6,
+          "widthPercent": 100,
+          "heightPercent": 111
+        },
+        "renderRect": {
+          "x": 386,
+          "y": -31,
+          "width": 465.0,
+          "height": 477.3
+        },
+        "status": "user-approved"
+      },
+      "Side-swept bangs": {
+        "baseRect": {
+          "x": 400,
+          "y": -25,
+          "width": 455,
+          "height": 420
+        },
+        "adjustment": {
+          "xOffset": -12,
+          "yOffset": 3,
+          "widthPercent": 100,
+          "heightPercent": 110
+        },
+        "renderRect": {
+          "x": 388,
+          "y": -22,
+          "width": 455.0,
+          "height": 462.0
+        },
+        "status": "user-approved"
+      }
+    },
+    "back": {
+      "Loose waves": {
+        "baseRect": {
+          "x": 385,
+          "y": -25,
+          "width": 480,
+          "height": 650
+        },
+        "adjustment": {
+          "xOffset": -8,
+          "yOffset": 24,
+          "widthPercent": 104,
+          "heightPercent": 106
+        },
+        "renderRect": {
+          "x": 377,
+          "y": -1,
+          "width": 499.2,
+          "height": 689.0
+        },
+        "status": "user-approved"
+      },
+      "Ponytail": {
+        "baseRect": {
+          "x": 310,
+          "y": -95,
+          "width": 485,
+          "height": 700
+        },
+        "adjustment": {
+          "xOffset": -1,
+          "yOffset": 17,
+          "widthPercent": 102,
+          "heightPercent": 116
+        },
+        "renderRect": {
+          "x": 309,
+          "y": -78,
+          "width": 494.7,
+          "height": 812.0
+        },
+        "status": "user-approved"
+      },
+      "Wavy bob": {
+        "baseRect": {
+          "x": 410,
+          "y": -25,
+          "width": 430,
+          "height": 445
+        },
+        "adjustment": {
+          "xOffset": -17,
+          "yOffset": 9,
+          "widthPercent": 105,
+          "heightPercent": 100
+        },
+        "renderRect": {
+          "x": 393,
+          "y": -16,
+          "width": 451.5,
+          "height": 445.0
+        },
+        "status": "user-approved"
+      }
+    },
+    "top": {
+      "Midnight tube": {
+        "baseRect": {
+          "x": 537,
+          "y": 454,
+          "width": 171,
+          "height": 91
+        },
+        "adjustment": {
+          "xOffset": -4,
+          "yOffset": 0,
+          "widthPercent": 106,
+          "heightPercent": 125
+        },
+        "renderRect": {
+          "x": 533,
+          "y": 454,
+          "width": 181.26,
+          "height": 113.75
+        },
+        "status": "user-approved"
+      },
+      "Fallen Star": {
+        "baseRect": {
+          "x": 493,
+          "y": 399,
+          "width": 263,
+          "height": 278
+        },
+        "adjustment": {
+          "xOffset": 0,
+          "yOffset": 0,
+          "widthPercent": 100,
+          "heightPercent": 100
+        },
+        "renderRect": {
+          "x": 493,
+          "y": 399,
+          "width": 263.0,
+          "height": 278.0
+        },
+        "status": "unverified redesigned asset; prototype default only",
+        "obsoletePreRedesignAdjustment": {
+          "xOffset": 28,
+          "yOffset": 2,
+          "widthPercent": 88,
+          "heightPercent": 118
+        }
+      },
+      "Cathedral tank": {
+        "baseRect": {
+          "x": 521,
+          "y": 397,
+          "width": 202,
+          "height": 270
+        },
+        "adjustment": {
+          "xOffset": -4,
+          "yOffset": 0,
+          "widthPercent": 105,
+          "heightPercent": 100
+        },
+        "renderRect": {
+          "x": 517,
+          "y": 397,
+          "width": 212.1,
+          "height": 270.0
+        },
+        "status": "user-approved"
+      }
+    },
+    "bottom": {
+      "Fitted skirt": {
+        "baseRect": {
+          "x": 493,
+          "y": 601,
+          "width": 260,
+          "height": 249
+        },
+        "adjustment": {
+          "xOffset": -3,
+          "yOffset": -7,
+          "widthPercent": 105,
+          "heightPercent": 101
+        },
+        "renderRect": {
+          "x": 490,
+          "y": 594,
+          "width": 273.0,
+          "height": 251.49
+        },
+        "status": "user-approved"
+      },
+      "Wide-leg pants": {
+        "baseRect": {
+          "x": 410,
+          "y": 625,
+          "width": 428,
+          "height": 596
+        },
+        "adjustment": {
+          "xOffset": 0,
+          "yOffset": 0,
+          "widthPercent": 100,
+          "heightPercent": 100
+        },
+        "renderRect": {
+          "x": 410,
+          "y": 625,
+          "width": 428.0,
+          "height": 596.0
+        },
+        "status": "unverified redesigned asset; prototype default only",
+        "obsoletePreRedesignAdjustment": {
+          "xOffset": -97,
+          "yOffset": -4,
+          "widthPercent": 164,
+          "heightPercent": 105
+        }
+      }
+    },
+    "dress": {
+      "Short celestial dress": {
+        "baseRect": {
+          "x": 444,
+          "y": 453,
+          "width": 360,
+          "height": 410
+        },
+        "adjustment": {
+          "xOffset": -9,
+          "yOffset": -13,
+          "widthPercent": 105,
+          "heightPercent": 105
+        },
+        "renderRect": {
+          "x": 435,
+          "y": 440,
+          "width": 378.0,
+          "height": 430.5
+        },
+        "status": "user-approved"
+      },
+      "Royal sapphire gown": {
+        "baseRect": {
+          "x": 400,
+          "y": 453,
+          "width": 448,
+          "height": 620
+        },
+        "adjustment": {
+          "xOffset": -77,
+          "yOffset": -15,
+          "widthPercent": 134,
+          "heightPercent": 110
+        },
+        "renderRect": {
+          "x": 323,
+          "y": 438,
+          "width": 600.32,
+          "height": 682.0
+        },
+        "status": "user-approved"
+      }
+    },
+    "shoe": {
+      "Classic lace-up boots": {
+        "baseRect": {
+          "x": 480,
+          "y": 950,
+          "width": 294,
+          "height": 291
+        },
+        "adjustment": {
+          "xOffset": 0,
+          "yOffset": 0,
+          "widthPercent": 100,
+          "heightPercent": 100
+        },
+        "renderRect": {
+          "x": 480,
+          "y": 950,
+          "width": 294.0,
+          "height": 291.0
+        },
+        "status": "user-approved"
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "avatar": "male",
+  "layerOrder": [
+    "back",
+    "body",
+    "boots",
+    "bottom",
+    "top",
+    "front"
+  ],
+  "units": {
+    "xOffset": "prototype pixels",
+    "yOffset": "prototype pixels",
+    "widthPercent": "percent of initial asset width",
+    "heightPercent": "percent of initial asset height",
+    "hue": "degrees"
+  },
+  "assets": [
+    {
+      "layer": "back",
+      "name": "Short layered",
+      "xOffset": -36,
+      "yOffset": 22,
+      "widthPercent": 119,
+      "heightPercent": 115,
+      "hue": 0
+    },
+    {
+      "layer": "back",
+      "name": "Shoulder waves",
+      "xOffset": -1,
+      "yOffset": 0,
+      "widthPercent": 102,
+      "heightPercent": 100,
+      "hue": 0
+    },
+    {
+      "layer": "front",
+      "name": "Messy fringe",
+      "xOffset": -21,
+      "yOffset": 0,
+      "widthPercent": 111,
+      "heightPercent": 111,
+      "hue": 0
+    },
+    {
+      "layer": "front",
+      "name": "Comma hair",
+      "xOffset": -18,
+      "yOffset": 17,
+      "widthPercent": 108,
+      "heightPercent": 105,
+      "hue": 0
+    },
+    {
+      "layer": "boots",
+      "name": "Eclipse boots",
+      "xOffset": 0,
+      "yOffset": 0,
+      "widthPercent": 100,
+      "heightPercent": 100,
+      "hue": 0
+    },
+    {
+      "layer": "bottom",
+      "name": "Midnight trousers",
+      "xOffset": -23,
+      "yOffset": -2,
+      "widthPercent": 117,
+      "heightPercent": 103,
+      "hue": 0
+    },
+    {
+      "layer": "bottom",
+      "name": "Astral trousers",
+      "xOffset": -10,
+      "yOffset": 0,
+      "widthPercent": 111,
+      "heightPercent": 102,
+      "hue": 0
+    },
+    {
+      "layer": "top",
+      "name": "Eclipse Jacket",
+      "xOffset": 7,
+      "yOffset": 0,
+      "widthPercent": 98,
+      "heightPercent": 111,
+      "hue": 0
+    },
+    {
+      "layer": "top",
+      "name": "Midnight Poet",
+      "xOffset": -39,
+      "yOffset": 10,
+      "widthPercent": 116,
+      "heightPercent": 113,
+      "hue": 0
+    }
+  ]
+}
