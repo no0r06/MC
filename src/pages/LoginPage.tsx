@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import loginBackground from "../assets/backgroundthemes/Moonlit Gothic Gate to the Castle.png";
+import RegistrationFlow from "../domains/player/registration/RegistrationFlow";
 
 type LoginMode = "welcome" | "register" | "recover";
 
@@ -36,23 +37,11 @@ function LoginPage() {
                     </button>
                 </>
             )}
-
-            {mode === "register" && (
-                <>
-                    <h1 className="text-3xl">
-                        Create Your Account
-                    </h1>
-
-                    <p>Registration process</p>
-
-                    <button
-                        onClick={() => setMode("welcome")}
-                        className="bg-sapphire px-6 py-2 rounded-lg cursor-pointer"
-                    >
-                        Back
-                    </button>
-                </>
-            )}
+                {mode === "register" && (
+               <RegistrationFlow
+        onBack={() => setMode("welcome")}
+                  />
+                )}
 
             {mode === "recover" && (
                 <>
