@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "name": "Mafia Caelestis",
+    "artDirection": "Celestial Gothic",
+    "personality": ["Celestial", "Gothic", "Aristocratic", "Mysterious", "Luxurious"],
+    "tagline": {"text": "Even the stars can lie.", "status": "proposed"},
+    "logo": {
+      "type": "Standalone celestial star",
+      "source": "Original card-back emblem",
+      "appearance": "Ornate silver Gothic geometry, sapphire and violet interior, luminous center",
+      "includeText": false,
+      "background": "Transparent intended",
+      "restrictions": ["Do not stretch or distort", "Do not incorporate the game name"],
+      "smallSizeVariant": "Pending readability testing"
+    }
+  },
+  "palette": {
+    "name": "Sapphire Noir",
+    "colors": {
+      "deepOcean": "#111923",
+      "sapphire": "#1E3652",
+      "steelBlue": "#536B88",
+      "blueViolet": "#40334F",
+      "silverSlate": "#777F8C",
+      "frostedSilver": "#D7DCE1"
+    }
+  },
+  "typography": {
+    "titles": {
+      "fontFamily": "Cinzel Decorative",
+      "fallback": "serif",
+      "usage": ["Game title", "Page headings", "Phase announcements", "Victory announcements", "Role titles"]
+    },
+    "body": {
+      "fontFamily": "GFS Didot",
+      "fallback": "serif",
+      "usage": ["Buttons", "Navigation", "Chat messages", "Instructions", "Timers", "Statistics", "Settings", "Forms"]
+    },
+    "rules": ["Reserve metallic effects for major titles", "Use solid colors for ordinary text", "Provide generous spacing around decorative headings", "Avoid excessive capitalization in body text", "Use consistent typography across factions"]
+  },
+  "factions": {
+    "civilians": {"primaryColor": "#1E3652", "identity": ["Unity", "Truth", "Order"]},
+    "mafia": {"primaryColor": "#40334F", "identity": ["Mystery", "Deception", "Strategy"]},
+    "sharedIdentity": "Silver and the celestial star"
+  },
+  "assets": {
+    "avatarStyle": "Customizable 2.5D anime Gothic",
+    "environment": "Celestial palaces",
+    "cardStyle": "Celestial Royalty"
+  },
+  "interface": {
+    "buttons": "Metallic borders and subtle curves",
+    "panels": "Dark translucent surfaces",
+    "borders": "Thin silver ornamentation",
+    "shadows": "Soft and atmospheric",
+    "lighting": "Subtle blue and violet illumination",
+    "particles": "Small delicate floating lights",
+    "animations": "Smooth cinematic transitions",
+    "primaryTextColor": "#D7DCE1",
+    "decoration": "Restrained and purposeful"
+  },
+  "restrictions": ["Avoid colors outside the palette except functional status indicators and customization options", "Do not introduce additional fonts unless readability testing requires them", "Avoid excessive glow and ornamentation", "Do not distort the official logo", "Avoid animations that interfere with gameplay", "Prioritize readability over aesthetics"],
+  "validationPending": ["Logo transparency and visibility against palace backgrounds", "Logo readability at favicon sizes", "GFS Didot readability on mobile and in chat", "Accessibility and contrast testing", "Asset optimization"],
+  "status": "Branding design decisions complete; implementation validation pending"
+}

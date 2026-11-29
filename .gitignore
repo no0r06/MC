@@ -1,24 +1,58 @@
-# Logs
-logs
-*.log
+# ===== Node / React / Vite =====
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.local
+.vite/
+
+# npm/yarn/pnpm logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# ===== ASP.NET Core / .NET =====
+[Bb]in/
+[Oo]bj/
+[Dd]ebug*/
+[Rr]elease*/
+[Pp]ublish/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
 
-# Editor directories and files
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# ===== Environment and local configuration =====
+.env
+.env.*
+!.env.example
+*.local.json
+appsettings.*.local.json
+
+# ===== Visual Studio / .NET tooling =====
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.dtbcache
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# ===== IDE and operating system files =====
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
+Thumbs.db
+Desktop.ini
 *.sw?
